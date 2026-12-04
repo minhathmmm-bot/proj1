@@ -5,7 +5,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="nav-left">
-        <img className='logoimage' src="./brewe.jpeg"/> 
+        <img className='logoimage' src="./brewelogo.jpeg"/> 
         <Link to="/" className="logo">BREWE</Link>
         <Link to="/menu" className="nav-link">MENU</Link>
         <Link to="/rewards" className="nav-link">REWARDS</Link>
